@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #eef4fa;
+  --bg-elevated: #ffffff;
+  --steel: #d5e6f4;
+  --line: rgba(12, 40, 72, 0.14);
+  --text: #0a1f33;
+  --muted: #3f5d78;
+  --copper: #1f6fad;
+  --copper-bright: #2684cc;
+  --copper-dim: rgba(31, 111, 173, 0.16);
+  --navy: #0a2740;
+  --navy-soft: #123554;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-elevated: var(--bg-elevated);
+  --color-steel: var(--steel);
+  --color-line: var(--line);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-copper: var(--copper);
+  --color-copper-bright: var(--copper-bright);
+  --color-copper-dim: var(--copper-dim);
+  --color-navy: var(--navy);
+  --color-navy-soft: var(--navy-soft);
+  --font-sans: var(--font-body), system-ui, sans-serif;
+  --font-display: var(--font-display-family), system-ui, sans-serif;
+  --text-4xl--line-height: 1.25;
+  --text-5xl--line-height: 1.22;
+  --text-6xl--line-height: 1.2;
+  --text-7xl--line-height: 1.15;
+  --text-8xl--line-height: 1.12;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+.font-display,
+h1,
+h2,
+h3 {
+  font-family: var(--font-display-family), system-ui, sans-serif;
+  line-height: 1.25;
+  overflow: visible;
+}
+
+::selection {
+  background: var(--copper);
+  color: #ffffff;
+}
