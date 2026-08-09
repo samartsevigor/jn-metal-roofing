@@ -5,6 +5,7 @@ import { PHONE, PHONE_HREF } from "@/lib/content";
 
 const links = [
   { href: "#services", label: "Services" },
+  { href: "#portfolio", label: "Portfolio" },
   { href: "#area", label: "Service Area" },
   { href: "#about", label: "About" },
   { href: "#contact", label: "Contact" },
