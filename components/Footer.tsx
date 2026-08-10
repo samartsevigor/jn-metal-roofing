@@ -1,4 +1,5 @@
 import { EMAIL, EMAIL_HREF, PHONE, PHONE_HREF } from "@/lib/content";
+import { DEMO_DISCLAIMER } from "@/lib/demo";
 
 export function Footer() {
   return (
@@ -17,7 +18,7 @@ export function Footer() {
           <a href={EMAIL_HREF} className="transition hover:text-white">
             {EMAIL}
           </a>
-          <p className="mt-2">© {new Date().getFullYear()} J&amp;N Metal Roofing Inc.</p>
+          <p className="mt-2 max-w-sm text-xs leading-relaxed">{DEMO_DISCLAIMER}</p>
         </div>
       </div>
     </footer>

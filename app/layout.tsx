@@ -16,6 +16,14 @@ export const metadata: Metadata = {
   title: "J&N Metal Roofing | Saint John NB",
   description:
     "Metal roofing, siding, asphalt shingles, and 24-hour emergency repairs across New Brunswick. Free estimates — call 506 608-7085.",
+  robots: {
+    index: false,
+    follow: false,
+    googleBot: {
+      index: false,
+      follow: false,
+    },
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

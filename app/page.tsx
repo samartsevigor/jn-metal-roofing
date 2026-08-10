@@ -1,5 +1,6 @@
 import { About } from "@/components/About";
 import { ContactCTA } from "@/components/ContactCTA";
+import { DemoBanner } from "@/components/DemoBanner";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
@@ -13,6 +14,7 @@ import { WhyUs } from "@/components/WhyUs";
 export default function Home() {
   return (
     <>
+      <DemoBanner />
       <Header />
       <main>
         <Hero />
